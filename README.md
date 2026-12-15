@@ -16,7 +16,7 @@ Focusing on **LLMs · RAG · MCP · NLP · Medical Computer Vision**
 <a href="https://www.linkedin.com/in/reevanzaa">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://github.com/reevanza">
+<a href="https://github.com/reevanzaa">
   <img src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=7AA2F7" alt="GitHub" />
 </a>
 
