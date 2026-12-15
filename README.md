@@ -1,7 +1,7 @@
 Markdown
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1100&color=7AA2F7&center=true&vCenter=true&width=640&lines=Reevanza+Abel+Desta+Arifin;AI+Engineer+%7C+LLM+%7C+RAG+%7C+MCP;Telkom+University+Informatics+'27" alt="Typing Banner" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1100&color=7AA2F7&center=true&vCenter=true&width=640&lines=Reevanza+Abel+Desta+Arifin;AI+Engineer+%7C+LLM+%7C+RAG+%7C+MCP;Telkom+University+Informatics" alt="Typing Banner" />
 
 <br>
 
